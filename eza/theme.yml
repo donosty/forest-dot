@@ -1,0 +1,105 @@
+colourful: true
+
+filekinds:
+  normal:
+    foreground: "#F2F3E8"
+
+  directory:
+    foreground: "#D8C77A"
+    is_bold: true
+
+  symlink:
+    foreground: "#3F7E4D"
+
+  executable:
+    foreground: "#7FBE5B"
+    is_bold: true
+
+  pipe:
+    foreground: "#C5D1C1"
+
+  socket:
+    foreground: "#C5D1C1"
+
+  block_device:
+    foreground: "#7FBE5B"
+
+  char_device:
+    foreground: "#7FBE5B"
+
+  special:
+    foreground: "#B6D87A"
+
+  mount_point:
+    foreground: "#7FBE5B"
+    is_bold: true
+
+file_type:
+  image:
+    foreground: "#B6D87A"
+
+  video:
+    foreground: "#7FBE5B"
+
+  music:
+    foreground: "#7FBE5B"
+
+  document:
+    foreground: "#F2F3E8"
+
+  compressed:
+    foreground: "#D8C77A"
+
+  compiled:
+    foreground: "#3F7E4D"
+
+  source:
+    foreground: "#7FBE5B"
+
+  build:
+    foreground: "#D8C77A"
+
+  temp:
+    foreground: "#6F7D70"
+    is_dimmed: true
+
+punctuation:
+  foreground: "#6F7D70"
+
+date:
+  foreground: "#C5D1C1"
+
+header:
+  foreground: "#7FBE5B"
+  is_bold: true
+
+permissions:
+  user_read:
+    foreground: "#F2F3E8"
+
+  user_write:
+    foreground: "#D8C77A"
+
+  user_execute_file:
+    foreground: "#7FBE5B"
+
+  user_execute_other:
+    foreground: "#7FBE5B"
+
+  group_read:
+    foreground: "#C5D1C1"
+
+  group_write:
+    foreground: "#D8C77A"
+
+  group_execute:
+    foreground: "#7FBE5B"
+
+  other_read:
+    foreground: "#6F7D70"
+
+  other_write:
+    foreground: "#D8C77A"
+
+  other_execute:
+    foreground: "#7FBE5B"

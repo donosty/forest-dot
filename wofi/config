@@ -1,0 +1,76 @@
+```ini
+# ==========================================
+# Wofi - Configuración principal
+# ==========================================
+
+# Lanzador de aplicaciones
+show=drun
+
+# Buscar mientras escribes
+insensitive=true
+
+# Mostrar iconos de las aplicaciones
+allow_images=true
+
+# Tamaño de los iconos
+image_size=32
+
+# Número de filas visibles
+lines=7
+
+# Orientación
+columns=1
+
+# Mantener el teclado enfocado
+gtk_dark=true
+
+# No mostrar información adicional
+print_command=true
+
+# Ancho de la ventana
+width=600
+
+# Altura automática según contenido
+height=450
+
+# Posición centrada
+location=center
+
+# Seleccionar automáticamente el primer resultado
+no_actions=true
+
+# Mostrar el buscador
+prompt=Search
+
+# Cache de aplicaciones
+cache_file=/dev/null
+```
+```ini
+# ==========================================
+# Wofi - Forest Anime
+# ==========================================
+
+show=drun
+
+insensitive=true
+
+allow_images=true
+image_size=34
+
+lines=7
+columns=1
+
+gtk_dark=true
+
+width=600
+height=450
+
+location=center
+
+no_actions=true
+
+prompt=Search
+
+cache_file=/dev/null
+```
+

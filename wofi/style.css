@@ -1,0 +1,227 @@
+/*
+ * =========================================================
+ *                  WOFI — FOREST ANIME
+ * =========================================================
+ *
+ *  Black        #020806
+ *  Deep Forest  #06140C
+ *  Forest       #0D2418
+ *  Green        #123524
+ *  Mid Green    #1C5A38
+ *  Bright Green #72C96F
+ *  Soft White   #D8EFD9
+ *  Accent Gold  #F4D978
+ *
+ * =========================================================
+ */
+
+* {
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans", sans-serif;
+    font-size: 15px;
+}
+
+/* =========================================================
+ * MAIN WINDOW
+ * ========================================================= */
+
+window {
+    margin: 0px;
+    padding: 20px;
+
+    /*
+     * Mismo concepto de borde que las ventanas de Hyprland.
+     * El color puede ajustarse después para que coincida
+     * exactamente con tu hyprland.conf.
+     */
+    border: 2px solid rgba(114, 201, 111, 0.72);
+
+    border-radius: 18px;
+
+    /*
+     * Negro translúcido.
+     *
+     * No usamos un verde fuerte aquí.
+     * El wallpaper debe seguir siendo visible detrás.
+     */
+    background-color: rgba(0, 4, 2, 0.82);
+
+    color: #D8EFD9;
+}
+
+/* =========================================================
+ * SEARCH BOX
+ * ========================================================= */
+
+#input {
+    margin: 0px 0px 15px 0px;
+    padding: 12px 16px;
+
+    border: 1px solid rgba(114, 201, 111, 0.32);
+
+    border-radius: 11px;
+
+    background-color: rgba(13, 36, 24, 0.72);
+
+    color: #F4FFF5;
+
+    caret-color: #72C96F;
+}
+
+#input:focus {
+    border: 1px solid rgba(114, 201, 111, 0.72);
+
+    background-color: rgba(18, 53, 36, 0.78);
+
+    box-shadow:
+        0px 0px 12px rgba(114, 201, 111, 0.10);
+}
+
+#input placeholder {
+    color: rgba(216, 239, 217, 0.45);
+}
+
+/* =========================================================
+ * LIST
+ * ========================================================= */
+
+#outer-box {
+    margin: 0px;
+    padding: 0px;
+
+    background-color: transparent;
+}
+
+#scroll {
+    margin: 0px;
+    padding: 0px;
+
+    background-color: transparent;
+}
+
+#inner-box {
+    margin: 0px;
+    padding: 0px;
+
+    background-color: transparent;
+}
+
+/* =========================================================
+ * APPLICATION ENTRIES
+ * ========================================================= */
+
+#entry {
+    margin: 4px 0px;
+    padding: 10px 14px;
+
+    border: 1px solid transparent;
+    border-radius: 11px;
+
+    background-color: rgba(13, 36, 24, 0.30);
+
+    color: #D8EFD9;
+}
+
+/* =========================================================
+ * HOVER
+ * ========================================================= */
+
+#entry:hover {
+    background-color: rgba(28, 90, 56, 0.28);
+
+    border: 1px solid rgba(114, 201, 111, 0.28);
+
+    color: #F4FFF5;
+}
+
+/* =========================================================
+ * SELECTED APPLICATION
+ * ========================================================= */
+
+#entry:selected {
+    background-color: rgba(28, 90, 56, 0.55);
+
+    border: 1px solid rgba(114, 201, 111, 0.72);
+
+    color: #FFFFFF;
+
+    box-shadow:
+        0px 0px 14px rgba(114, 201, 111, 0.10);
+}
+
+/* =========================================================
+ * ICONS
+ * ========================================================= */
+
+#img {
+    margin-right: 13px;
+}
+
+/*
+ * Selected icons get a subtle visual boost.
+ */
+#entry:selected #img {
+    margin-right: 13px;
+}
+
+/* =========================================================
+ * TEXT
+ * ========================================================= */
+
+#text {
+    margin-left: 2px;
+
+    color: #D8EFD9;
+}
+
+#entry:selected #text {
+    color: #FFFFFF;
+
+    font-weight: bold;
+
+    text-shadow:
+        0px 0px 7px rgba(114, 201, 111, 0.16);
+}
+
+/* =========================================================
+ * SCROLLBAR
+ * ========================================================= */
+
+scrollbar {
+    background-color: transparent;
+}
+
+scrollbar slider {
+    min-width: 4px;
+
+    background-color: rgba(114, 201, 111, 0.30);
+
+    border-radius: 10px;
+}
+
+scrollbar slider:hover {
+    background-color: rgba(244, 217, 120, 0.60);
+}
+
+/* =========================================================
+ * SUBTLE GOLD ACCENT
+ * ========================================================= */
+
+/*
+ * Yellow is intentionally NOT the main color.
+ *
+ * It only appears in interaction details so it matches
+ * the QuickShell visual language.
+ */
+
+#input:focus {
+    box-shadow:
+        0px 0px 8px rgba(244, 217, 120, 0.05);
+}
+
+/* =========================================================
+ * CLEAN GTK DEFAULTS
+ * ========================================================= */
+
+entry:selected {
+    outline: none;
+}

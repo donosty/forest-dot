@@ -1,0 +1,438 @@
+/* =========================================================
+   WAYBAR — ARCH + HYPRLAND
+   Tema: Forest / Emerald / Cream
+   ========================================================= */
+
+
+/*
+   PALETA — DONOSTY
+   Negro base:       #0B1710
+   Superficie:       #112319
+   Gris oscuro:      #304638
+   Gris:             #C5D1C1
+   Blanco:           #F2F3E8
+   Beige:            #D8C77A
+   Verde oscuro:     #3F7E4D
+    Verde principal:  #7FBE5B
+    Verde claro:      #B6D87A
+*/
+
+/* =========================================================
+   CONFIGURACIÓN GENERAL
+   ========================================================= */
+
+* {
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans CJK JP", "Noto Sans CJK SC";
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: #F2F3E8;
+}
+
+
+/* =========================================================
+   LAS TRES ISLAS
+   ========================================================= */
+
+/*
+ * Cada sección de Waybar es una única isla.
+ *
+ * Izquierda  → .modules-left
+ * Centro     → .modules-center
+ * Derecha    → .modules-right
+ */
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: rgba(8, 20, 12, 0.90);
+
+    border: 2px solid rgba(92, 169, 106, 0.52);
+    border-radius: 16px;
+
+    margin-top: 6px;
+    margin-bottom: 0;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================================================
+   ISLA IZQUIERDA
+   ========================================================= */
+
+.modules-left {
+    margin-left: 10px;
+    padding: 3px 5px;
+}
+
+
+/* =========================================================
+   ISLA CENTRAL
+   ========================================================= */
+
+.modules-center {
+    padding: 3px 12px;
+}
+
+
+/* =========================================================
+   ISLA DERECHA
+   ========================================================= */
+
+.modules-right {
+    margin-right: 10px;
+    padding: 3px 5px;
+}
+
+
+/* =========================================================
+   LOGO DE ARCH
+   ========================================================= */
+
+#custom-arch {
+    color: #7FBE5B;
+
+    font-size: 18px;
+
+    padding: 2px 9px;
+
+    border-radius: 11px;
+
+    transition:
+        background 0.20s ease,
+        color 0.20s ease;
+}
+
+#custom-arch:hover {
+    background: rgba(63, 126, 77, 0.26);
+    color: #B6D87A;
+}
+
+
+/* =========================================================
+   TASKBAR
+   ========================================================= */
+
+#wlr-taskbar {
+    padding: 0 2px;
+}
+
+#wlr-taskbar button {
+    background: transparent;
+    color: #C5D1C1;
+
+    border: none;
+    border-radius: 11px;
+    box-shadow: none;
+    text-shadow: none;
+    outline: none;
+
+    padding: 3px 7px;
+    margin: 0 1px;
+
+    transition:
+        background 0.20s ease,
+        color 0.20s ease;
+}
+
+#wlr-taskbar button:hover,
+#taskbar button:hover {
+    background: rgba(63, 126, 77, 0.26);
+    color: #B6D87A;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+#wlr-taskbar button.active,
+#taskbar button.active {
+    color: #7FBE5B;
+    background: transparent;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+#wlr-taskbar button.active:hover,
+#taskbar button.active:hover {
+    background: rgba(63, 126, 77, 0.26);
+    color: #B6D87A;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+/* =========================================================
+   WORKSPACES
+   ========================================================= */
+
+#workspaces {
+    padding: 0 2px;
+}
+
+#workspaces button {
+    background: transparent;
+    color: #68716D;
+
+    border: none;
+    border-radius: 10px;
+    box-shadow: none;
+    text-shadow: none;
+    outline: none;
+
+    padding: 2px 7px;
+    margin: 0 1px;
+
+    transition:
+        background 0.20s ease,
+        color 0.20s ease;
+}
+
+
+/* Limpieza de sombras/fondos GTK nativos en todos los estados */
+#workspaces button *,
+#workspaces button:hover *,
+#workspaces button.active * {
+    text-shadow: none;
+    box-shadow: none;
+}
+
+
+/* Workspace normal + mouse */
+#workspaces button:hover {
+    background: rgba(63, 126, 77, 0.26);
+    color: #B6D87A;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+/* Workspace activo */
+#workspaces button.active {
+    background: rgba(63, 126, 77, 0.26);
+    color: #7FBE5B;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+/* Workspace activo + mouse */
+#workspaces button.active:hover {
+    background: rgba(63, 126, 77, 0.26);
+    color: #B6D87A;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+/* =========================================================
+   RELOJ
+   ========================================================= */
+
+#clock {
+    color: #F2F3E8;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    padding: 2px 12px;
+
+    border-radius: 11px;
+
+    transition:
+        background 0.20s ease,
+        color 0.20s ease;
+}
+
+#clock:hover {
+    background: rgba(63, 126, 77, 0.23);
+    color: #B6D87A;
+}
+
+
+#custom-cava {
+    color: #7FBE5B;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    padding: 2px 6px;
+
+    border-radius: 10px;
+
+    transition:
+        background 0.20s ease,
+        color 0.20s ease;
+}
+
+#custom-cava:hover {
+    background: rgba(63, 126, 77, 0.23);
+    color: #B6D87A;
+}
+
+#custom-cava.hidden {
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+}
+
+
+/* =========================================================
+   BATERÍA
+   ========================================================= */
+
+#battery {
+    color: #7FBE5B;
+
+    padding: 2px 8px;
+
+    border-radius: 10px;
+
+    transition:
+        background 0.20s ease,
+        color 0.20s ease;
+}
+
+#battery:hover {
+    background: rgba(63, 126, 77, 0.23);
+    color: #B6D87A;
+}
+
+
+/* Batería baja */
+
+#battery.warning {
+    color: #D8C77A;
+}
+
+#battery.critical {
+    color: #C97868;
+}
+
+
+/* =========================================================
+   MEMORIA RAM
+   ========================================================= */
+
+#memory {
+    color: #C5D1C1;
+
+    padding: 2px 8px;
+
+    border-radius: 10px;
+
+    transition:
+        background 0.20s ease,
+        color 0.20s ease;
+}
+
+#memory:hover {
+    background: rgba(63, 126, 77, 0.23);
+    color: #F2F3E8;
+}
+
+
+/* =========================================================
+   RED
+   ========================================================= */
+
+#network {
+    color: #F2F3E8;
+
+    padding: 2px 8px;
+
+    border-radius: 10px;
+
+    transition:
+        background 0.20s ease,
+        color 0.20s ease;
+}
+
+#network:hover {
+    background: rgba(63, 126, 77, 0.23);
+    color: #B6D87A;
+}
+
+
+/* =========================================================
+   BLUETOOTH
+   ========================================================= */
+
+#bluetooth {
+    color: #C5D1C1;
+
+    padding: 2px 8px;
+
+    border-radius: 10px;
+
+    transition:
+        background 0.20s ease,
+        color 0.20s ease;
+}
+
+#bluetooth:hover {
+    background: rgba(63, 126, 77, 0.23);
+    color: #F2F3E8;
+}
+
+
+#pulseaudio {
+    color: #7FBE5B;
+    padding: 2px 8px;
+    border-radius: 10px;
+    transition: background 0.20s ease, color 0.20s ease;
+}
+
+#pulseaudio:hover {
+    background: rgba(63, 126, 77, 0.23);
+    color: #B6D87A;
+}
+
+
+/* =========================================================
+   NOTIFICACIONES
+   ========================================================= */
+
+#custom-notifications {
+    color: #7FBE5B;
+
+    padding: 2px 8px;
+
+    border-radius: 10px;
+
+    transition:
+        background 0.20s ease,
+        color 0.20s ease;
+}
+
+#custom-notifications:hover {
+    background: rgba(63, 126, 77, 0.23);
+    color: #B6D87A;
+}
+
+#custom-power {
+    color: #7FBE5B;
+    padding: 0 12px;
+    margin: 0 4px;
+    border-radius: 10px;
+    transition: all 180ms ease;
+}
+
+#custom-power:hover {
+    color: #B6D87A;
+    background: rgba(63, 126, 77, 0.23);
+}
+
+
+/* =========================================================
+   TOOLTIPS
+   ========================================================= */
+
+tooltip {
+    background: rgba(8, 20, 12, 0.96);
+
+    border: 1px solid rgba(92, 169, 106, 0.40);
+    border-radius: 10px;
+
+    padding: 8px;
+
+    color: #F2F3E8;
+}

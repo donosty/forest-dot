@@ -1,0 +1,208 @@
+{
+    "layer": "top",
+    "position": "top",
+
+    "height": 40,
+    "spacing": 8,
+
+    "modules-left": [
+        "custom/arch",
+        "wlr/taskbar",
+        "hyprland/workspaces"
+    ],
+
+    "modules-center": [
+	"custom/player",
+	"custom/cava",
+        "clock"
+    ],
+
+    "modules-right": [
+        "battery",
+        "memory",
+        "network",
+        "bluetooth",
+	"pulseaudio",
+        "custom/notifications",
+	"custom/power"
+    ],
+
+    // ─────────────────────────────────────
+    // LOGO DE ARCH
+    // ─────────────────────────────────────
+
+    "custom/arch": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "wofi --show drun"
+    },
+
+    // ─────────────────────────────────────
+    // APLICACIONES ABIERTAS
+    // ─────────────────────────────────────
+
+    "wlr/taskbar": {
+        "format": "{icon}",
+        "icon-size": 18,
+        "tooltip-format": "{title}",
+        "on-click": "activate",
+        "on-click-middle": "close",
+        "ignore-list": []
+    },
+
+    // ─────────────────────────────────────
+    // WORKSPACES
+    // ─────────────────────────────────────
+    "hyprland/workspaces": {
+    	"disable-scroll": true,
+    	"all-outputs": true,
+    	"format": "{icon}",
+    	"format-icons": {
+        	"1": "一",
+        	"2": "二",
+        	"3": "三",
+        	"4": "四",
+        	"5": "五",
+        	"6": "六",
+        	"7": "七",
+        	"8": "八",
+        	"9": "九",
+        	"10": "十"
+    		}	
+	},
+	
+    // ─────────────────────────────────────
+    // RELOJ
+    // ─────────────────────────────────────
+
+    "clock": {
+        "format": "{:%H:%M}",
+        "format-alt": "{:%A, %d de %B}",
+        "tooltip-format": "<tt>{calendar}</tt>",
+        "interval": 1
+    },
+
+    //--------------------------------------
+    // SONIDO
+    //--------------------------------------
+
+    "custom/player": {
+    	"exec": "~/.config/waybar/scripts/player.sh",
+    	"return-type": "json",
+    	"interval": 1,
+    	"on-click": "playerctl play-pause",
+    	"on-click-middle": "playerctl next",
+    	"on-click-right": "playerctl previous",
+    	"signal": 8
+    },
+
+    "custom/cava": {
+        "exec": "$HOME/.config/waybar/scripts/cava_dynamic.sh",
+        "return-type": "json",
+        "format": "{}"
+    },
+
+
+    //"custom/cava": {
+   	// "exec": "cava -p ~/.config/cava/config_waybar | sed -u 's/;//g;s/0/ /g;s/1/▂/g;s/2/▃/g;s/3/▄/g;s/4/▅/g;s/5/▆/g;s/6/▇/g;s/7/█/g'",
+    	 //"format": "{}"
+    //},
+
+    // ─────────────────────────────────────
+    // BATERÍA
+    // ─────────────────────────────────────
+
+    "battery": {
+        "interval": 5,
+        "format": "{icon} {capacity}%",
+        "format-charging": "󰂄 {capacity}%",
+        "format-full": "󰁹 {capacity}%",
+        "format-icons": [
+            "󰁺",
+            "󰁻",
+            "󰁼",
+            "󰁽",
+            "󰁾",
+            "󰁿",
+            "󰂀",
+            "󰂁",
+            "󰂂",
+            "󰁹"
+        ],
+        "tooltip-format": "{timeTo} restantes"
+    },
+
+    // ─────────────────────────────────────
+    // MEMORIA RAM
+    // ─────────────────────────────────────
+
+    "memory": {
+        "interval": 2,
+        "format": "󰍛 {percentage}%",
+        "tooltip-format": "RAM utilizada: {used:0.1f} GiB / {total:0.1f} GiB"
+    },
+
+    // ─────────────────────────────────────
+    // RED
+    // ─────────────────────────────────────
+
+    "network": {
+        "interval": 3,
+
+        "format-wifi": "󰖩",
+        "format-ethernet": "󰈀",
+        "format-disconnected": "󰖪",
+
+        "tooltip-format-wifi": "{essid}\nSeñal: {signalStrength}%\nIP: {ipaddr}",
+        "tooltip-format-ethernet": "Ethernet\nIP: {ipaddr}",
+        "tooltip-format-disconnected": "Sin conexión",
+	"on-click": "nm-connection-editor"
+    },
+
+    // ─────────────────────────────────────
+    // BLUETOOTH
+    // ─────────────────────────────────────
+
+    "bluetooth": {
+        "format": "",
+        "format-disabled": "󰂲",
+        "format-connected": " {num_connections}",
+        "tooltip-format": "{controller_alias}\n{status}",
+	"on-click": "blueman-manager"
+    },
+
+    "pulseaudio": {
+    	"format": "{icon} {volume}%",
+    	"format-bluetooth": "󰂰 {volume}%",
+    	"format-muted": "󰝟",
+    	"format-icons": {
+        	"headphone": "",
+        	"hands-free": "󰋎",
+        	"headset": "󰋎",
+        	"phone": "",
+        	"portable": "",
+        	"car": "",
+        	"default": ["󰕿", "󰖀", "󰕾"]
+    	},
+    	"on-click": "swaync-client -t -sw",
+    	"on-scroll-up": "wpctl set-volume -l 1.5 @DEFAULT_AUDIO_SINK@ 2%+",
+    	"on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 2%-"
+    },
+
+    // ─────────────────────────────────────
+    // NOTIFICACIONES
+    // ─────────────────────────────────────
+
+    "custom/notifications": {
+        "format": "󰍩",
+        "tooltip": false,
+        "on-click": "swaync-client -t -sw"
+    },
+
+    "custom/power": {
+        "format": "󰐥",
+        "tooltip": true,
+        "tooltip-format": "Power Center",
+        "on-click": "qs -c donosty-power ipc call donostyPower toggle"
+    }
+}

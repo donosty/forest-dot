@@ -1,0 +1,142 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# =========================================================
+# DONOSTY — STARSHIP — FOREST / EMERALD / CREAM
+# =========================================================
+
+add_newline = true
+palette = 'donosty'
+
+# ---------------------------------------------------------
+# ESTRUCTURA DEL PROMPT
+# ---------------------------------------------------------
+
+format = """
+[╭─](green)$os$username$directory$git_branch$git_status$python$nodejs$rust$golang$lua$java$kubernetes$docker_context
+[╰─](green)$character"""
+
+# =========================================================
+# PALETA
+# =========================================================
+
+[palettes.donosty]
+green_dark = '#3F7E4D'
+green = '#7FBE5B'
+green_light = '#B6D87A'
+beige = '#D8C77A'
+white = '#F2F3E8'
+gray = '#C5D1C1'
+gray_dark = '#6F7D70'
+black = '#0B1710'
+red = '#C97868'
+
+# =========================================================
+# ARCH LINUX
+# =========================================================
+
+[os]
+disabled = false
+format = '[$symbol ]($style)'
+
+[os.symbols]
+Arch = ''
+
+# =========================================================
+# USUARIO & DIRECTORIO
+# =========================================================
+
+[username]
+show_always = true
+format = '[$user]($style) '
+style_user = 'bold green'
+
+[directory]
+style = 'bold beige'
+format = '[$path]($style) '
+truncation_length = 4
+truncate_to_repo = true
+truncation_symbol = '…/'
+home_symbol = '~'
+read_only = ' '
+read_only_style = 'gray'
+
+# =========================================================
+# GIT
+# =========================================================
+
+[git_branch]
+# Logo de GitHub en blanco, el nombre de la rama respeta el estilo (green_light)
+symbol = ' '
+format = '[$symbol](white)[$branch]($style) '
+style = 'green_light'
+truncation_length = 24
+truncation_symbol = '…'
+
+[git_status]
+# Los cambios en la rama se muestran en color blanco
+format = '([$all_status$ahead_behind]($style)) '
+style = 'white'
+conflicted = '!'
+ahead = '⇡'
+behind = '⇣'
+diverged = '⇕'
+untracked = '?'
+modified = '!'
+staged = '+'
+renamed = '»'
+deleted = '×'
+stashed = '$'
+
+# =========================================================
+# TECNOLOGÍAS (Entre corchetes)
+# =========================================================
+
+[python]
+symbol = ' '
+format = '[\[$symbol$version( $virtualenv)\]]($style) '
+style = 'beige'
+
+[nodejs]
+symbol = ' '
+format = '[\[$symbol$version\]]($style) '
+style = 'green'
+
+[rust]
+symbol = ' '
+format = '[\[$symbol$version\]]($style) '
+style = 'green_light'
+
+[golang]
+symbol = ' '
+format = '[\[$symbol$version\]]($style) '
+style = 'green'
+
+[lua]
+symbol = ' '
+format = '[\[$symbol$version\]]($style) '
+style = 'green_light'
+
+[java]
+symbol = ' '
+format = '[\[$symbol$version\]]($style) '
+style = 'beige'
+
+[kubernetes]
+symbol = '󱃾 '
+format = '[\[$symbol$context( \($namespace\))\]]($style) '
+style = 'green'
+disabled = false
+
+[docker_context]
+symbol = ' '
+format = '[\[$symbol$context\]]($style) '
+style = 'gray'
+
+# =========================================================
+# CARÁCTER DEL PROMPT
+# =========================================================
+
+[character]
+success_symbol = '[❯](bold green)'
+error_symbol = '[❯](bold red)'
+vimcmd_symbol = '[❮](bold green)'

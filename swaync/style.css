@@ -1,0 +1,186 @@
+/* =========================================================
+   SWAYNC — TEMA FOREST / EMERALD / CREAM
+   ========================================================= */
+
+/*
+   PALETA — DONOSTY
+   Negro base:       #0B1710
+   Superficie:       #112319
+   Gris oscuro:      #304638
+   Gris:             #C5D1C1
+   Blanco:           #F2F3E8
+   Beige:            #D8C77A
+   Verde oscuro:     #3F7E4D
+   Verde principal:  #7FBE5B
+   Verde claro:      #B6D87A
+*/
+
+* {
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans CJK JP";
+    font-size: 13px;
+    background-clip: padding-box;
+}
+
+.control-center {
+    background: rgba(8, 20, 12, 0.94);
+    border: 1px solid rgba(92, 169, 106, 0.52);
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    padding: 14px;
+    color: #F2F3E8;
+}
+
+/* Título */
+.widget-title {
+    color: #7FBE5B;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.widget-title > button {
+    background: rgba(63, 126, 77, 0.20);
+    color: #7FBE5B;
+    border: 1px solid rgba(63, 126, 77, 0.28);
+    border-radius: 8px;
+    padding: 4px 10px;
+}
+
+.widget-title > button:hover {
+    background: rgba(63, 126, 77, 0.28);
+    color: #B6D87A;
+}
+
+/* Reproductor MPRIS (Carátula, Canción y Botones) */
+.widget-mpris {
+    background: rgba(17, 35, 25, 0.80);
+    border: 1px solid rgba(63, 126, 77, 0.23);
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.widget-mpris-title {
+    font-weight: bold;
+    color: #F2F3E8;
+}
+
+.widget-mpris-subtitle {
+    color: #D8C77A;
+    font-size: 11px;
+}
+
+/* Control de Volumen y Sliders */
+.widget-volume {
+    background: rgba(17, 35, 25, 0.80);
+    border: 1px solid rgba(63, 126, 77, 0.23);
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 12px;
+    color: #7FBE5B;
+}
+
+trough highlight {
+    background: #7FBE5B;
+    border-radius: 6px;
+}
+
+scale trough {
+    background: rgba(242, 243, 232, 0.11);
+    border-radius: 6px;
+    min-height: 8px;
+}
+
+slider {
+    background: #F2F3E8;
+    border-radius: 50%;
+    min-width: 14px;
+    min-height: 14px;
+}
+
+/* Modo No Molestar */
+.widget-dnd {
+    background: rgba(17, 35, 25, 0.80);
+    border: 1px solid rgba(63, 126, 77, 0.23);
+    border-radius: 12px;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    color: #F2F3E8;
+}
+
+.widget-dnd switch {
+    background: rgba(242, 243, 232, 0.16);
+    border-radius: 12px;
+}
+
+.widget-dnd switch:checked {
+    background: #7FBE5B;
+}
+
+/* Tarjetas de Notificaciones */
+.notification-row {
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.notification {
+    background: rgba(17, 35, 25, 0.90);
+    border: 1px solid rgba(63, 126, 77, 0.28);
+    border-radius: 12px;
+    margin-top: 6px;
+    padding: 10px;
+}
+
+.notification-content {
+    color: #F2F3E8;
+}
+
+/* =========================================================
+   POPUP NOTIFICATIONS (Banners flotantes)
+   ========================================================= */
+
+.floating-notifications.background .notification-row {
+    margin: 10px 10px 0 0; /* Espaciado desde el borde superior derecho */
+}
+
+.floating-notifications.background .notification-row .notification-background {
+    border-radius: 12px;
+    background: rgba(8, 20, 12, 0.94);
+    border: 1px solid rgba(92, 169, 106, 0.52);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.4);
+    /* Forzar un tamaño mínimo para que se vean simétricas */
+    min-height: 75px;
+}
+
+/* Imagen/Icono de la aplicación (Telegram, YouTube, etc.) */
+.notification-icon,
+.notification-default-icon {
+    border-radius: 10px;
+    margin-right: 12px;
+}
+
+
+/* =========================================================
+   ALERTAS DE BATERÍA
+   ========================================================= */
+
+/* Batería baja — 20% */
+.notification.low {
+    border-color: rgba(216, 199, 122, 0.55);
+}
+
+.notification.low .notification-content {
+    color: #F2F3E8;
+}
+
+/* Batería crítica — 10% */
+.notification.critical {
+    border-color: rgba(182, 216, 122, 0.75);
+    box-shadow:
+        0 0 12px rgba(127, 190, 91, 0.18),
+        0 4px 18px rgba(0, 0, 0, 0.5);
+}
+
+.notification.critical .notification-content {
+    color: #F2F3E8;
+}

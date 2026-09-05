@@ -1,0 +1,92 @@
+# =========================================================
+# KITTY — DONOSTY THEME
+# =========================================================
+
+# ---------------------------------------------------------
+# GENERAL
+# ---------------------------------------------------------
+
+font_family      JetBrainsMono Nerd Font
+font_size        11.0
+
+window_padding_width 12
+
+# ---------------------------------------------------------
+# FONDO / TRANSPARENCIA
+# ---------------------------------------------------------
+
+background #0D0F0E
+foreground #E6ECE9
+
+background_opacity 0.70
+
+# ---------------------------------------------------------
+# CURSOR
+# ---------------------------------------------------------
+
+cursor #8CC7A8
+cursor_text_color #0D0F0E
+
+# ---------------------------------------------------------
+# SELECCIÓN
+# ---------------------------------------------------------
+
+selection_background #3F6F5A
+selection_foreground #E6ECE9
+
+# ---------------------------------------------------------
+# COLORES ANSI
+# ---------------------------------------------------------
+
+# Negro
+color0  #0D0F0E
+color8  #303735
+
+# Rojo
+color1  #C96B6B
+color9  #E28A8A
+
+# Verde
+color2  #6FAF8F
+color10 #8CC7A8
+
+# Amarillo / Beige
+color3  #D8C7A8
+color11 #E6D7BC
+
+# Azul
+color4  #7897B5
+color12 #91B0CF
+
+# Magenta
+color5  #A982A8
+color13 #C29FC1
+
+# Cyan
+color6  #72A6A0
+color14 #91C5BE
+
+# Blanco
+color7  #C9D0CD
+color15 #E6ECE9
+
+# ---------------------------------------------------------
+# TAB BAR
+# ---------------------------------------------------------
+
+tab_bar_background #0D0F0E
+
+active_tab_foreground #0D0F0E
+active_tab_background #6FAF8F
+active_tab_font_style bold
+
+inactive_tab_foreground #A7B0AB
+inactive_tab_background #141817
+inactive_tab_font_style normal
+
+# ---------------------------------------------------------
+# TAB BAR SEPARATION
+# ---------------------------------------------------------
+
+tab_bar_margin_color #0D0F0E
+
