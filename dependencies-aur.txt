@@ -1,0 +1,5 @@
+mpvpaper \
+mpv \
+waypaper \
+papirus-folders-git \
+
