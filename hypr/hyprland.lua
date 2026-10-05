@@ -50,8 +50,29 @@ hl.config({
             active_border = "rgb(7FBE5B)",
             inactive_border = "rgb(304638)",
         },
+
+	layout = "dwindle",
     },
 })
+
+
+-- =========================================================
+-- DWINDLE
+-- =========================================================
+
+hl.config({
+    dwindle = {
+        preserve_split = true,
+        smart_split = false,
+        smart_resizing = true,
+        force_split = 0,
+        use_active_for_splits = true,
+        default_split_ratio = 1.0,
+        split_width_multiplier = 1.0,
+    },
+})
+
+
 
 -- =========================================================
 -- DECORATION
