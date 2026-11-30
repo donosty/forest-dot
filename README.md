@@ -10,7 +10,6 @@
   <img alt="Hyprland" src="https://img.shields.io/badge/WM-Hyprland-58E1FF?logo=hyprland&logoColor=111111">
   <img alt="Lua" src="https://img.shields.io/badge/Config-Lua-2C2D72?logo=lua&logoColor=white">
   <img alt="QML" src="https://img.shields.io/badge/UI-QML-41CD52?logo=qt&logoColor=white">
-  <img alt="License" src="https://img.shields.io/badge/License-Personal%20Use-lightgrey">
 </p>
 
 **forest-dot** reúne mis configuraciones (*dotfiles*), herramientas y pequeños componentes propios para construir un entorno de trabajo sobre **Arch Linux**. El proyecto combina una experiencia visual coherente —inspirada en una paleta forestal— con controles de escritorio, automatizaciones y herramientas orientadas al desarrollo.
@@ -196,6 +195,8 @@ El repositorio funciona como una base versionada de configuraciones personales; 
 - La configuración de Hyprland está escrita en Lua y se desarrolló para Hyprland 0.56.2; verifica la compatibilidad de la versión instalada.
 - Algunas acciones invocan utilidades o scripts personales ubicados en `~/.local/bin`, por ejemplo `screenshot`, `lock-weather` y `lock-music`. Esos archivos no forman parte del inventario actual de este repositorio.
 - El script de batería presupone una ruta de dispositivo UPower llamada `battery_BAT0`; puede ser necesario ajustarla según el hardware.
+- El archivo `wofi/config` debe revisarse antes de desplegarse: la versión actual contiene marcadores de bloques Markdown alrededor de las opciones INI, que deben retirarse para que Wofi lo interprete correctamente.
+- `.zshrc` presupone que Oh My Zsh y los plugins `zsh-autosuggestions` y `zsh-syntax-highlighting` ya estén instalados.
 - Revisa rutas, comandos, permisos, dispositivos y dependencias antes de iniciar la sesión con estas configuraciones.
 - El contenido de los manifiestos de dependencias debe validarse con el sistema destino; no sustituyen una comprobación de compatibilidad.
 
